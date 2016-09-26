@@ -1,3 +1,4 @@
+# Shopping Center SIM
 ## Type of agents
  - Customer
  - Manager/Shop Assitant
