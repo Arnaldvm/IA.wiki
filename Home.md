@@ -32,19 +32,17 @@
  - Buy
  - Argue/Fight
  - Leave without paying
- - Hurto (?)
+ - Theft
 
 ##Manager/Shop Assitant
- - Vendre
- - Publicitar
- - Discutir/Baralla(Avisar segurata)
+ - Sell
+ - Advertise
+ - Argue (security officers would be warned)
 
 ## Security officer
- - Frenar discusió
- - Frenar baralla i detenir
+ - Stop argument
+ - Arrest people
  - Don't react
-
-
 
 ## Waiter
 
