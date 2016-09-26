@@ -1,21 +1,21 @@
-# Type of agents
+## Type of agents
  - Customer
  - Manager/Shop Assitant
  - Waiter
  - Security officer
 
-# List of Structures
+## List of Structures
 
-##Leisure
+### Leisure
  - Cinema
  - Bowling
 
-## Food
+### Food
  - Fast Food
  - Restaurant
  - Buffet
 
-## Shopping
+### Shopping
  - Clothes Shop 
  - Shoe Shop
  - Super
@@ -24,9 +24,9 @@
  - Jewellery
  - Parking (not available till certain lvl is reached)
 
-# Atomic Behaviours
+## Atomic Behaviours
 
-##Customer
+### Customer
 
  - Go to either of the 3 zones.
  - Buy
@@ -34,23 +34,23 @@
  - Leave without paying
  - Theft
 
-##Manager/Shop Assitant
+### Manager/Shop Assitant
  - Sell
  - Advertise
  - Argue (security officers would be warned)
 
-## Security officer
+### Security officer
  - Stop argument
  - Arrest people
  - Don't react
 
-## Waiter
+### Waiter
 
  - Note food + recommend food
  - Bring food
  - Drop the food
 
-# Player influence to destabilize the ecosystem
+## Player influence to destabilize the ecosystem
 
  - Add/remove structures
  - Upgrade stuctures
@@ -59,13 +59,13 @@
  - Marketing/Sales
 
 
-# Costs / Money sources
-##Costs:
+## Costs / Money sources
+### Costs:
  - Salaries
  - Structure Maintenance
  - Legal problems
 
-##Sources:
+### Sources:
  - Customers' income
  - Prizes
 
